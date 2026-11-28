@@ -18,9 +18,7 @@ jobs:
       # The launchpad owns the 360º glossary. Fail if this portal's offline copy drifts.
       - name: Shared glossary matches the canonical launchpad source
         run: |
-          curl --fail --silent --show-error --location --retry 3 --retry-delay 2 \\
-            https://raw.githubusercontent.com/cyberdudeuk/cyberdudeuk.github.io/main/data/shared-glossary.json \\
-            --output /tmp/shared-glossary.json
+          curl --fail --silent --show-error --location --retry 3 --retry-delay 2 --output /tmp/shared-glossary.json https://raw.githubusercontent.com/cyberdudeuk/cyberdudeuk.github.io/main/data/shared-glossary.json
           if ! cmp --silent data/shared-glossary.json /tmp/shared-glossary.json; then
             echo "::error::data/shared-glossary.json differs from the canonical launchpad copy. Update it from cyberdudeuk.github.io/data/shared-glossary.json."
             diff -u data/shared-glossary.json /tmp/shared-glossary.json || true
