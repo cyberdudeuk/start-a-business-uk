@@ -3,8 +3,7 @@ message: If you use this guide, please cite it as below.
 title: "Starting a business in the UK: the whole journey"
 type: dataset
 authors:
-  - family-names: Silva
-    given-names: Emanuel
+  - name: cyberdudeuk
     orcid: https://orcid.org/0009-0000-5880-7219
 repository-code: https://github.com/cyberdudeuk/start-a-business-uk
 url: https://cyberdudeuk.github.io/start-a-business-uk/
