@@ -22,7 +22,7 @@ legal:
 maintenance:
   type: internal
   contacts:
-    - name: Emanuel Silva
+    - name: cyberdudeuk
 localisation:
   localisationReady: false
   availableLanguages: [en]

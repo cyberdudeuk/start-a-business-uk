@@ -15,6 +15,8 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - name: Privacy guard (no legal name in tracked files)
+        run: python3 .github/name-guard.py
       # The launchpad owns the 360º glossary. Fail if this portal's offline copy drifts.
       - name: Shared glossary matches the canonical launchpad source
         run: |
